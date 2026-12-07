@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the company policy threshold for on-time delivery?",
+    "supplier_ids": [],
+    "expected_sources": ["01_procurement_policy.md"]
+  },
+  {
+    "question": "When is supplier concentration considered a risk?",
+    "supplier_ids": [],
+    "expected_sources": ["01_procurement_policy.md", "05_risk_management.md"]
+  },
+  {
+    "question": "What quality action is required when defects exceed three percent?",
+    "supplier_ids": [],
+    "expected_sources": ["03_quality_requirements.md"]
+  },
+  {
+    "question": "Can generative AI calculate the supplier KPIs itself?",
+    "supplier_ids": [],
+    "expected_sources": ["06_ai_governance.md"]
+  },
+  {
+    "question": "What does the Atlas agreement say about poor delivery performance?",
+    "supplier_ids": ["SUP-001"],
+    "expected_sources": ["11_contract_atlas.md"]
+  },
+  {
+    "question": "Is Meridian allowed to charge a premium for better reliability?",
+    "supplier_ids": ["SUP-003"],
+    "expected_sources": ["13_contract_meridian.md"]
+  },
+  {
+    "question": "What approval is needed for an order above fifty thousand euros?",
+    "supplier_ids": [],
+    "expected_sources": ["04_approval_and_allocation.md"]
+  },
+  {
+    "question": "Why should recent performance trend be reviewed instead of only the historical average?",
+    "supplier_ids": [],
+    "expected_sources": ["02_supplier_evaluation_framework.md", "05_risk_management.md"]
+  }
+]

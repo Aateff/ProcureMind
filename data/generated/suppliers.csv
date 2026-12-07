@@ -1,0 +1,13 @@
+supplier_id,supplier_name,country,category,criticality,payment_terms
+SUP-001,Atlas Components,Poland,Electronic Components,Strategic,45
+SUP-002,Nova Industrial,Czechia,Electronic Components,Preferred,45
+SUP-003,Meridian Components,Germany,Electronic Components,Strategic,30
+SUP-004,Delta Precision,Slovakia,Electronic Components,Preferred,45
+SUP-005,FerroSource,Italy,Raw Materials,Strategic,60
+SUP-006,Baltic Metals,Lithuania,Raw Materials,Preferred,45
+SUP-007,Ardent Materials,Austria,Raw Materials,Preferred,30
+SUP-008,PackRight,Hungary,Packaging,Standard,45
+SUP-009,EcoPack Solutions,Slovenia,Packaging,Preferred,30
+SUP-010,PrimePack,Croatia,Packaging,Standard,45
+SUP-011,SwiftLine Logistics,Bosnia and Herzegovina,Logistics,Strategic,30
+SUP-012,NorthBridge Freight,Serbia,Logistics,Preferred,30
