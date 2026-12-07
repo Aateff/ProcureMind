@@ -2,7 +2,7 @@
 
 **Procurement Intelligence & Supplier Decision Support**
 
-ProcureMind is a portfolio-grade Business Analytics + RAG application that combines **deterministic supplier analytics** with **retrieval-augmented generation**. It answers procurement questions using calculated KPIs plus evidence retrieved from procurement policies, quality rules, approval procedures, risk guidance and supplier contracts.
+ProcureMind is a procurement intelligence application that combines **deterministic supplier analytics** with **retrieval-augmented generation**. It answers procurement questions using calculated KPIs alongside evidence retrieved from procurement policies, quality rules, approval procedures, risk guidance and supplier contracts.
 
 The central design rule is simple:
 
@@ -12,7 +12,7 @@ This keeps the numerical layer auditable while still using generative AI where i
 
 ---
 
-## 1. What the project demonstrates
+## 1. Features
 
 - Python / Pandas analytics over 1,900 synthetic purchase orders
 - SQLite relational data layer with indexed supplier/order tables
@@ -30,11 +30,11 @@ This keeps the numerical layer auditable while still using generative AI where i
 - Unit tests for calculations and text processing
 - Docker / Compose configuration for reproducible deployment
 
-The dataset is **synthetic by design**. It contains controlled business patterns that make the demo useful without pretending to use confidential company data.
+The included dataset is **synthetic by design**. It contains controlled business patterns for development and testing, without using confidential company data.
 
 ---
 
-## 2. Demo business problem
+## 2. The problem
 
 Procurement analysts have two different information problems:
 
@@ -269,7 +269,7 @@ http://localhost:8501
 
 ---
 
-## 6. The demo data story
+## 6. Sample data
 
 The synthetic data contains 12 suppliers and 1,900 purchase orders across 2025–2026.
 
@@ -287,7 +287,7 @@ Higher-priced but highly reliable. This demonstrates total-cost-of-ownership rea
 ### PackRight
 Recent delivery deterioration plus category concentration. This demonstrates that supplier risk is not captured by one performance score.
 
-These patterns are intentionally synthetic and reproducible; they are not presented as real company events.
+These patterns are synthetic and reproducible; they are not presented as real company events.
 
 ---
 
@@ -375,13 +375,13 @@ A displayed retrieval relevance value is **vector similarity**, not a calibrated
 
 ---
 
-## 9. Recommended demo sequence
+## 9. Using the application
 
-### Demo A — dashboard / anomaly discovery
+### Supplier performance review
 
 Open **Supplier 360 → Atlas Components**.
 
-Show:
+Review:
 
 - historical on-time rate
 - latest 90-day rate
@@ -389,11 +389,9 @@ Show:
 - risk flags
 - delivery and quality trend charts
 
-Explain:
+The dashboard identifies operational changes while keeping KPI calculations in the analytical layer.
 
-> “The analytical layer identifies the change. I don't ask the LLM to calculate any of these KPIs.”
-
-### Demo B — grounded decision
+### Grounded recommendations
 
 Open **Decision Copilot** and use **Atlas allocation**.
 
@@ -401,15 +399,13 @@ The system should combine numerical deterioration with Atlas's contract and gene
 
 Then expand `[S1]` / `[S2]` to show that the supporting text really exists.
 
-### Demo C — price vs reliability
+### Price versus reliability
 
 Use **Reliability vs price** with Nova and Meridian.
 
-Explain:
+This comparison supports decisions where delivery reliability matters as much as price.
 
-> “This is where the system becomes decision support rather than a dashboard. The cheapest supplier is not automatically the best supplier if the business objective prioritises delivery reliability.”
-
-### Demo D — graceful degradation
+### Resilient operation
 
 If the Mistral API is unavailable, the application still calculates KPIs, retrieves evidence, and generates a deterministic fallback summary.
 
@@ -505,7 +501,7 @@ Supplier contracts, policies and procedures are better treated as external knowl
 
 ---
 
-## 15. Important limitations
+## 15. Limitations and production considerations
 
 This is a professional **prototype**, not a production procurement platform.
 
@@ -526,7 +522,7 @@ Before production deployment, add:
 - database backup and recovery
 - formal user acceptance testing
 
-A good technical discussion should acknowledge these limits rather than claiming the prototype is enterprise-ready.
+These additions are required before using the application with production procurement data.
 
 ---
 
@@ -543,12 +539,4 @@ Then:
 - UI: `http://localhost:8501`
 - API docs: `http://localhost:8000/docs`
 
-For the interview, the local Python setup is simpler and easier to debug. Docker is included to demonstrate a clean deployment path, not because it is required for the demo.
-
----
-
-## 17. Interview explanation in one sentence
-
-> “ProcureMind explores how generative AI can complement traditional business analytics: Python calculates supplier performance, RAG retrieves the relevant contracts and procurement rules, and Mistral uses both to produce a grounded decision-support recommendation whose evidence the user can inspect.”
-
-That is the core of the project.
+The local Python setup is convenient for development. Docker provides a reproducible deployment path.
